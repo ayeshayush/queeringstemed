@@ -1,5 +1,5 @@
 # Hugo configuration file
-title: My Site
+title: queeringstemed.net
 
 # import hextra as module
 module:
@@ -18,29 +18,40 @@ markup:
 
 menu:
   main:
-    - name: Docs
-      pageRef: /docs
+    - name: Works
+      pageRef: /work
       weight: 1
     - name: About
       pageRef: /about
       weight: 2
-    - name: Contact ↗
-      url: "https://github.com/imfing"
+    - name: Teaching
+      pageRef: /teaching
       weight: 3
-    - name: Search
+    - name: Publications
+      pageRef: /publications
       weight: 4
+    - name: Resources & Materials
+      pageRef: /resources
+      weight: 5
+    - name: Outreach
+      pageRef: /outreach
+      weight: 6
+    - name: Contact
+      pageRef: /#contact
+      weight: 7
+    - name: Blog ↗
+      url: "https://daxayoni.blog"
+      weight: 8
+    - name: Search
+      weight: 9
       params:
         type: search
-    - name: GitHub
-      weight: 5
-      url: "https://github.com/imfing/hextra-starter-template"
+   
+    - name: LinkedIn
+      weight: 10
+      url: "https://www.linkedin.com/in/ayush-gupta-07451a15/"
       params:
-        icon: github
-    - name: Twitter
-      weight: 6
-      url: "https://twitter.com/"
-      params:
-        icon: x-twitter
+        icon: linkedin
 
 params:
   navbar:
@@ -48,9 +59,11 @@ params:
     displayLogo: false
 
   footer:
-    displayCopyright: false
-    displayPoweredBy: true
+    displayCopyright: true
+    displayPoweredBy: false
 
   editURL:
-    enable: true
-    base: "https://github.com/imfing/hextra-starter-template/edit/main/content"
+    enable: false
+    base: ""
+
+

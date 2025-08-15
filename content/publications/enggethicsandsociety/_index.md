@@ -1,0 +1,12 @@
+---
+title: On Engineering and Society, Engineering Ethics
+toc: false
+---
+- Gupta, A., Philip, T. M., Turpen, C., & Elby, A. (2022). Assumptions matter! epistemological, ideological, and axiological aspects of assumptions that undergird collective reasoning about science, technology, and society. In The learning sciences in conversation (pp. 181-191). Routledge.
+- Gupta, A., Turpen, C., Philip, T. M., & Elby, A. (2019). Narrative constructions of stances towards engineers’ work in the context of weaponized military drones. In Transdisciplinarity, Embodiment, and Critical Perspectives in STEM Education, (Editors: Pratim Sengupta, Marie-Claire Shanahan, and Beaumie Kim) (pp. 251-272). Springer.
+- Turpen, C., Radoff, J., Gupta, A., Sabo, H., & Elby, A. (2019, June). Examining How Engineering Educators Produce, Reproduce, or Challenge Meritocracy and Technocracy in Pedagogical Reasoning. Paper presented at 2019 ASEE Annual Conference & Exposition, Tampa, Florida. (URL:https://www.asee.org/public/conferences/140/papers/27347/view)
+- Philip, T. M., Gupta, A., Elby, A., & Turpen, C. (2018). Why Ideology Matters for Learning: A Case of Ideological Convergence in an Engineering Ethics Classroom Discussion on Drone Warfare. Journal of the Learning Sciences, 27(2), 183–223.https://doi.org/10.1080/10508406.2017.1381964
+- Papak, A.^, & Gupta, A., & Turpen, C. A. (2018, June), Examining the Relationships Between How Students Construct Stakeholders and the Ways Students Conceptualize Harm from Engineering Design. Paper presented at 2018 ASEE Annual Conference & Exposition, Salt Lake City, Utah.https://peer.asee.org/30471[Best Paper Award in the Liberal Education/Engineering & Society (LEES) Division for 2018]
+- Gupta, A. (2017, June), A Practitioner Account of Integrating Macro-ethics Discussion in an Engineering Design Class. Proceedings of the 2017 ASEE Annual Conference & Exposition, Columbus, Ohio.https://peer.asee.org/27498
+- Gupta A., Elby, A., Phillip, T. M., Turpen, C. (2016) The dynamics of perspective-taking in discussions on socio-technical issues. Proceedings of the ASEE Annual Conference 2016
+- Gupta, A., Elby, A., & Phillip, T. M, (2015) How engineering students think about the roles and responsibilities of engineers with respect to broader social and global impact of engineering and technology, Proceedings of the ASEE Annual Conference 2015. Paper ID #13146
